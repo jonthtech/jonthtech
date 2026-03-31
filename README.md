@@ -24,7 +24,7 @@ Desarrollador web en formación y estudiante de Informática en la **UPTAMCA**. 
 
 ## 👨‍🏫 Academia Jonth Tech (Material de Clase)
 ¿Eres parte de los 20 alumnos de mi clase? Aquí puedes encontrar los recursos que usamos en vivo:
-* 💻 **Repositorio de Clases:** [Códigos de Frontend (HTML/CSS) y Lógica (Python)](#) *(Nota: Recuerda cambiar este "#" por el link de tu repositorio de clases cuando lo tengas)*
+* 💻 **Repositorio de Clases:** [(https://canva.link/programacionenlanube)]
 
 ---
 
