@@ -5,7 +5,7 @@
 </p>
 
 ### 🚀 Desarrollador de Software | Especialista en Soluciones Web e Infraestructura
-Desarrollador web en formación y estudiante de Informática en la **UPTAMCA**. Especializado en la creación de interfaces modernas, lógica de programación aplicada y estructuración de bases de datos. Comprometido con la optimización de procesos mediante la tecnología.
+Desarrollador web en formación y estudiante de Informática en la **UPTAMCA**. Especializado en la creación de interfaces modernas y lógica de programación aplicada. Comprometido con la optimización de procesos mediante la tecnología.
 
 ---
 
@@ -14,12 +14,17 @@ Desarrollador web en formación y estudiante de Informática en la **UPTAMCA**. 
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
 * **Desarrollo Frontend & Backend:** Maquetación semántica en HTML/CSS y lógica estructurada en Python orientada a la eficiencia.
-* **Educación Tecnológica:** Instructor de desarrollo web, facilitando el aprendizaje de programación desde cero.
+* **Educación Tecnológica:** Instructor de desarrollo de páginas web, facilitando el aprendizaje de programación desde cero.
+
+---
+
+## 👨‍🏫 Academia Jonth Tech (Material de Clase)
+¿Eres parte de los 20 alumnos de mi clase? Aquí puedes encontrar los recursos que usamos en vivo:
+* 💻 **Repositorio de Clases:** [Códigos de Frontend (HTML/CSS) y Lógica (Python)](#) *(Nota: Recuerda cambiar este "#" por el link de tu repositorio de clases cuando lo tengas)*
 
 ---
 
@@ -31,13 +36,13 @@ Desarrollador web en formación y estudiante de Informática en la **UPTAMCA**. 
 ## 📜 Certificaciones y Trayectoria
 He impartido formación técnica en la Biblioteca "Epoima" de Carrizal bajo el respaldo del **IABIM** y la **Gobernación de Miranda**, además de continuar mi preparación profesional constante:
 
-* 🌐 **Programación de Páginas Web:** [![Certificado Web](https://img.shields.io/badge/Certificado-Instructor_Web-F24E1E?style=flat-square&logo=html5&logoColor=white)](https://github.com/jonthtech/Certificaciones/blob/main/web.jpeg)
+* 🌐 **Programación de Páginas Web:** [![Certificado Web](https://img.shields.io/badge/Certificado-Instructor_Web-F24E1E?style=flat-square&logo=html5&logoColor=white)](https://github.com/jonthtech/Certificaciones/blob/main/web.jpeg?raw=true)
 * 🤖 **Iniciación al Desarrollo con IA** (BIG school - Brais Moure): 
-  [![Certificado IA](https://img.shields.io/badge/Certificado-IA_BIGschool-000000?style=flat-square&logo=openai&logoColor=white)](https://github.com/jonthtech/Certificaciones/blob/main/Certificado-IA-BIGschool.jpeg)
+  [![Certificado IA](https://img.shields.io/badge/Certificado-IA_BIGschool-000000?style=flat-square&logo=openai&logoColor=white)](https://github.com/jonthtech/Certificaciones/blob/main/Certificado-IA-BIGschool.jpeg?raw=true)
 * 📊 **Capacitador en Herramientas Administrativas:**
-  * [![Excel](https://img.shields.io/badge/Certificado-Excel_Expert-217346?style=flat-square&logo=microsoft-excel&logoColor=white)](https://github.com/jonthtech/Certificaciones/blob/main/EXCEL.jpeg)
-  * [![Canva](https://img.shields.io/badge/Certificado-Diseño_Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)](https://github.com/jonthtech/Certificaciones/blob/main/CANVA.jpeg)
-  * [![RRSS](https://img.shields.io/badge/Certificado-Gestión_RRSS-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://github.com/jonthtech/Certificaciones/blob/main/RRSS.jpeg)
+  * [![Excel](https://img.shields.io/badge/Certificado-Excel_Expert-217346?style=flat-square&logo=microsoft-excel&logoColor=white)](https://github.com/jonthtech/Certificaciones/blob/main/EXCEL.jpeg?raw=true)
+  * [![Canva](https://img.shields.io/badge/Certificado-Diseño_Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)](https://github.com/jonthtech/Certificaciones/blob/main/CANVA.jpeg?raw=true)
+  * [![RRSS](https://img.shields.io/badge/Certificado-Gestión_RRSS-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://github.com/jonthtech/Certificaciones/blob/main/RRSS.jpeg?raw=true)
 
 ---
 
@@ -64,5 +69,4 @@ Ofrezco soluciones integrales para la presencia digital de tu negocio o proyecto
 
 ---
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jonthtech&show_icons=true&theme=transparent&hide_border=true" alt="Estadísticas de jonthtech" />
-</p>
+  <img src="https://github-readme-stats.vercel.app/api?username=jonthtech&show_icons=true&title_color=38bdf8&icon_color=38bdf8&text_color=f8fafc&bg_color=0f172a&hide_border=true" alt="Estadísticas de jonthtech" />
