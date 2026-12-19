@@ -95,7 +95,7 @@ Ofrezco soluciones integrales para la presencia digital de tu negocio o proyecto
 ## 📫 Conectemos
 📍 **Ubicación:** Los Teques, Venezuela 🇻🇪 | 🏢 **Organización:** Zion JM 4
 
-<a href="https://t.me/JonthZion_bot"><img src="https://img.shields.io/badge/Asistente_Virtual-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Bot JonthZion" /></a>
+
 
 <p align="left">
   <a href="https://zionjm4.com/"><img src="https://img.shields.io/badge/Web_Zion_JM_4-00AEEF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Sitio Web Zion JM 4" /></a>
