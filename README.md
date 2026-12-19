@@ -9,13 +9,22 @@ Desarrollador web en formación y estudiante de Informática en la **UPTAMCA**. 
 
 ---
 
-## 🛠️ Stack Tecnológico
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
+Markdown
+### 🛠️ Stack Tecnológico
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+
+- **Desarrollo Frontend & Backend:** Maquetación semántica en HTML/CSS, interactividad en JavaScript y lógica estructurada en Python y PHP orientada a la eficiencia.
+- **Control de Versiones & Despliegue:** Gestión de proyectos con Git, GitHub, GitHub Pages y administración de hosting web con cPanel.
+- **Educación Tecnológica:** Instructor de desarrollo web (WordPress, HTML/CSS), Canva e IA aplicada, facilitando el aprendizaje desde cero.
 
 * **Desarrollo Frontend & Backend:** Maquetación semántica en HTML/CSS y lógica estructurada en Python orientada a la eficiencia.
 * **Educación Tecnológica:** Instructor de desarrollo de páginas web, facilitando el aprendizaje de programación desde cero.
